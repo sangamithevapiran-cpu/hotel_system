@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | Luxury Stay</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <section class="page-bg">
+        <div class="container">
+            <div class="center-card">
+                <h1>Confirm Payment</h1>
+                <p>Please review your booking details before completing payment.</p>
+
+                <div class="summary-box">
+                    <div><strong>Name:</strong> {{ session['name'] }}</div>
+                    <div><strong>Email:</strong> {{ session['email'] }}</div>
+                    <div><strong>Room:</strong> {{ session['room'] }}</div>
+                </div>
+
+                <form action="/pay" method="POST">
+                    <button type="submit" class="btn">Pay Now</button>
+                </form>
+
+                <a href="/" class="small-link">Back to Home</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

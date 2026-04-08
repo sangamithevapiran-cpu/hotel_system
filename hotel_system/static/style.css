@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(10, 20, 40, 0.55), rgba(10, 20, 40, 0.65)),
+        url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.page-bg {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(8, 15, 30, 0.55), rgba(8, 15, 30, 0.60)),
+        url("https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    padding: 50px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    min-height: 680px;
+}
+
+.left-panel {
+    padding: 60px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(7, 25, 55, 0.70), rgba(18, 75, 95, 0.45));
+}
+
+.left-panel h1 {
+    font-size: 3rem;
+    margin-bottom: 18px;
+    line-height: 1.15;
+}
+
+.left-panel p {
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.highlights {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.highlight {
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    font-size: 0.92rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.form-panel {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 45px 35px;
+}
+
+.form-panel h2 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: #0f172a;
+}
+
+.form-panel .subtext {
+    color: #6b7280;
+    margin-bottom: 28px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.form-control {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #0f766e;
+    box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #0f766e, #155e75);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    opacity: 0.96;
+}
+
+.btn-secondary {
+    background: #1e293b;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    color: white;
+}
+
+.brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.nav-link {
+    color: white;
+    background: rgba(255,255,255,0.12);
+    padding: 10px 16px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.center-card {
+    max-width: 540px;
+    margin: 50px auto;
+    padding: 38px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+}
+
+.center-card h1,
+.center-card h2 {
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+.center-card p {
+    color: #64748b;
+    margin-bottom: 24px;
+}
+
+.summary-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+}
+
+.summary-box div {
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.summary-box strong {
+    color: #0f172a;
+}
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.35);
+}
+
+.admin-panel {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.admin-header h1 {
+    color: #0f172a;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+table th {
+    background: #0f766e;
+    color: white;
+    text-align: left;
+    padding: 16px;
+    font-size: 0.95rem;
+}
+
+table td {
+    padding: 15px 16px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #334155;
+}
+
+table tr:hover td {
+    background: #f8fafc;
+}
+
+.small-link {
+    display: inline-block;
+    margin-top: 14px;
+    color: #0f766e;
+    font-weight: 600;
+}
+
+.login-bg {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(10, 20, 40, 0.60), rgba(10, 20, 40, 0.65)),
+        url("https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+}
+
+@media (max-width: 900px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .left-panel {
+        padding: 40px 28px;
+    }
+
+    .left-panel h1 {
+        font-size: 2.2rem;
+    }
+
+    .form-panel {
+        padding: 30px 24px;
+    }
+}

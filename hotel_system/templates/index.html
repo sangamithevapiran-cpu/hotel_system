@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Stay Booking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <div class="top-nav">
+                <div class="brand">Luxury Stay</div>
+                <a href="/login" class="nav-link">Admin Login</a>
+            </div>
+
+            <div class="card booking-grid">
+                <div class="left-panel">
+                    <h1>Reserve a premium stay with comfort, elegance, and ease.</h1>
+                    <p>
+                        Book refined rooms with a seamless reservation experience, curated amenities,
+                        and a modern hospitality atmosphere designed for business and leisure travelers.
+                    </p>
+
+                    <div class="highlights">
+                        <div class="highlight">24/7 Concierge</div>
+                        <div class="highlight">Ocean View Suites</div>
+                        <div class="highlight">Fine Dining</div>
+                        <div class="highlight">Instant Booking</div>
+                    </div>
+                </div>
+
+                <div class="form-panel">
+                    <h2>Book Your Room</h2>
+                    <p class="subtext">Complete the form below to continue to secure payment.</p>
+
+                    <form action="/book" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input class="form-control" type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input class="form-control" type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="room">Choose Room Type</label>
+                            <select class="form-control" id="room" name="room" required>
+                                <option value="">Select a room</option>
+                                <option value="Single Room">Single Room</option>
+                                <option value="Double Room">Double Room</option>
+                                <option value="Deluxe Room">Deluxe Room</option>
+                                <option value="Executive Suite">Executive Suite</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn">Continue to Payment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
